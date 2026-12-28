@@ -1,0 +1,21 @@
+# C build outputs
+/build/
+*.o
+a.out
+
+# Debugging and coverage
+*.dSYM/
+*.gcda
+*.gcno
+*.gcov
+core
+core.[0-9]*
+!core/
+
+# Local editor and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
