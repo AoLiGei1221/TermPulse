@@ -21,6 +21,6 @@ entire `build/` directory.
 | --- | --- |
 | `src/` | C sources for sampling, terminal output, and signal handling |
 | `include/` | Shared types and function declarations |
-| `docs/` | [Original CSCB09 A3 documentation](docs/README.pdf) |
+| `docs/` | Report about this project |
 | `tests/fixtures/` | [Sample output from a sequential run](tests/fixtures/test_case_200_3_seq.txt) |
 | `build/` | Generated executable, object files, and dependency files (ignored by Git) |
